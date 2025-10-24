@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent {}
+
+        /* main1 */
+
+        #parent #parent-main1 {
+            padding-top: 210px;
+            height: 500px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+
+        }
+
+        section::before {
+            position: absolute;
+            background-image: url(https://i.gifer.com/9FfX.gif);
+            background-repeat: no-repeat;
+            background-size: cover;
+            content: '';
+            inset: 0;
+            opacity: 0.9;
+        }
+
+        h1,
+        h3 {
+            isolation: isolate;
+        }
+
+        #parent #parent-main1 #parent-main1-container1 {
+            height: 50px;
+        }
+
+        #parent #parent-main1 #parent-main1-container1 img {
+
+            height: 38px;
+            width: 200px;
+        }
+
+        #parent #parent-main1 #parent-main1-container2 {
+            height: 40px;
+        }
+
+        #parent #parent-main1 #parent-main1-container2 h1 {
+            font-size: 50px;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+        }
+
+        #parent #parent-main1 #parent-main1-container3 {
+            height: 90px;
+
+        }
+
+        #parent #parent-main1 #parent-main1-container3 h1 {
+            font-size: 50px;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+        }
+
+        #parent #parent-main1 #parent-main1-container4 {
+            height: 25px;
+        }
+
+        #parent #parent-main1 #parent-main1-container4 h3 {
+            font-weight: bolder;
+            font-size: 23px;
+            color: white;
+        }
+
+        #parent #parent-main1 #parent-main1-container5 {
+            height: 10px;
+        }
+
+        #parent #parent-main1 #parent-main1-container5 h3 {
+            font-weight: bolder;
+            font-size: 23px;
+            color: white;
+        }
+
+        #parent #parent-main1 #parent-main1-container6 {
+            padding-top: 80px;
+            display: flex;
+
+        }
+
+        #parent #parent-main1 #parent-main1-container6 #parent-main1-container6-button1 img {
+            height: 70px;
+            width: 210px;
+        }
+
+        #parent #parent-main1 #parent-main1-container6 #parent-main1-container6-button2 img {
+            height: 70px;
+            width: 210px;
+            margin-left: 15px;
+        }
+
+        #parent #parent-main1 #parent-main1-container7 h3 {
+            color: white;
+        }
+
+        #parent #parent-main1 #parent-main1-container7 {
+            height: 100px;
+            animation-name: scrolldown;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;
+
+        }
+
+        @keyframes scrolldown {
+            0% {
+                margin-bottom: 5px;
+            }
+
+            50% {
+                margin-top: 5px;
+            }
+
+            100% {
+                margin-bottom: 5px;
+            }
+        }
+
+        /* main2 */
+        #parent #parent-main2 {
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main2 img {
+            height: 400px;
+
+        }
+
+        #parent #parent-main2 #parent-main2-container1 {
+            height: 400px;
+            width: 25%;
+
+        }
+
+        #parent #parent-main2 #parent-main2-container1 img {
+            height: 250px;
+            width: 250px;
+        }
+
+        #parent #parent-main2 #parent-main2-container2 {
+            height: 400px;
+            width: 40%;
+            padding-left: 50px;
+            padding-top: 300px;
+        }
+
+        #parent #parent-main2 #parent-main2-container2 #parent-main2-container2-part1 {
+            height: 20px;
+
+        }
+
+        #parent #parent-main2 #parent-main2-container2 #parent-main2-container2-part1 h1 {
+            color: red;
+            font-size: 60px;
+            font-weight: bolder;
+
+        }
+
+        #parent #parent-main2 #parent-main2-container2 #parent-main2-container2-par2 {
+            height: 100px;
+
+        }
+
+        #parent #parent-main2 #parent-main2-container2 #parent-main2-container2-part2 h1 {
+            color: red;
+            font-size: 60px;
+            font-weight: bolder;
+
+        }
+
+        #parent #parent-main2 #parent-main2-container2 #parent-main2-container2-part3 {
+            height: 100px;
+            width: 65%;
+
+        }
+
+        #parent #parent-main2 #parent-main2-container2 #parent-main2-container2-part3 p {
+            font-size: 20px;
+            color: rgb(148, 148, 148);
+            text-align: center;
+            font-weight: 500;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        }
+
+        #parent #parent-main2 #parent-main2-container3 {
+            height: 400px;
+            width: 20%;
+        }
+
+        #parent #parent-main2 #parent-main2-container3 #parent-main2-container3-part1 img {
+            height: 250px;
+            width: 250px;
+        }
+
+        #parent #parent-main2 #parent-main2-container3 #parent-main2-container3-part2 img {
+            height: 250px;
+            width: 250px;
+        }
+
+        /* main3 */
+        #parent #parent-main3 {
+            margin-top: 100px;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        #parent #parent-main3 #parent-main3-container1 {
+            height: 100px;
+            width: 60%;
+            border: 1px solid rgb(248, 195, 203);
+            border-radius: 19px;
+            box-shadow: 1px 1px 1px grey;
+            display: flex;
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part1 {
+            height: 100px;
+            width: 40%;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part1 #parent-main3-container1-part1-subpart1 #parent-main3-container1-part1-subpart1-section1 h1 {
+            color: grey;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            height: 15px;
+            width: 30%;
+
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part1 #parent-main3-container1-part1-subpart1 #parent-main3-container1-part1-subpart1-section2 h3 {
+            color: rgb(172, 170, 170);
+            height: 15px;
+            width: 30%;
+
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part1 #parent-main3-container1-part1-subpart1 #parent-main3-container1-part1-subpart2 {
+            height: 100px;
+            width: 10%;
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part2 {
+            height: 100px;
+            width: 20%;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part2 #parent-main3-container1-part2-subpart1 #parent-main3-container1-part2-subpart1-section1 h1 {
+            color: grey;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            height: 15px;
+            width: 15%;
+
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part2 #parent-main3-container1-part2-subpart1 #parent-main3-container1-part2-subpart1-section2 h3 {
+            color: rgb(172, 170, 170);
+            height: 15px;
+            width: 15%;
+
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part2 #parent-main3-container1-part2-subpart1 #parent-main3-container1-part2-subpart2 {
+            height: 100px;
+            width: 10%;
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part3 {
+            height: 100px;
+            width: 40%;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part3 #parent-main3-container1-part3-subpart1 #parent-main3-container1-part3-subpart1-section1 h1 {
+            color: grey;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            height: 15px;
+            /* width: 30%; */
+
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part3 #parent-main3-container1-part3-subpart1 #parent-main3-container1-part3-subpart1-section2 h3 {
+            color: rgb(172, 170, 170);
+            height: 15px;
+            /* width: 30%; */
+
+        }
+
+        #parent #parent-main3 #parent-main3-container1 #parent-main3-container1-part3 #parent-main3-container1-part3-subpart1 #parent-main3-container1-part3-subpart2 {
+            height: 100px;
+            /* width: 30%; */
+        }
+
+        /* main4 */
+
+        #parent #parent-main4 {
+            background-image: url("https://e0.pxfuel.com/wallpapers/448/516/desktop-wallpaper-aurora-petal-in-baby-pink-to-white-gradient-olean.jpg");
+            background-repeat: no-repeat;
+            background-size: 100% 200%;
+            height: 680px;
+            overflow: hidden;
+
+
+        }
+
+        /* main-container1 */
+
+        #parent #parent-main4 #parent-main4-container1 {
+            text-align: center;
+            height: 250px;
+
+        }
+
+        #parent #parent-main4 #parent-main4-container1-part1 h1 {
+            color: rgb(250, 86, 86);
+            font-weight: bolder;
+            font-size: 55px;
+            height: 20px;
+
+        }
+
+        #parent #parent-main4 #parent-main4-container1-part2 h1 {
+            color: rgb(250, 86, 86);
+            font-weight: bolder;
+            font-size: 55px;
+            height: 50px;
+        }
+
+        #parent #parent-main4 #parent-main4-container1-part3 h3 {
+            color: grey;
+            font-weight: 490;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            height: 50px;
+            width: 25%;
+            margin-left: 480px;
+        }
+
+        /* main4-container2 */
+        #parent #parent-main4 #parent-main4-container2 {
+            height: 350px;
+
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 {
+            height: 350px;
+            width: 25%;
+            margin-left: 200px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart1 {
+            height: 172px;
+            display: flex;
+            justify-content: space-evenly;
+
+
+        }
+
+        /* subpart1 */
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart1 #parent-main4-container2-part1-subpart1-section1 {
+            height: 120px;
+            width: 100px;
+            background-color: white;
+            box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart1 #parent-main4-container2-part1-subpart1-section1 #parent-main4-container2-part1-subpart1-section1-subsection1 img {
+            height: 70px;
+            width: 100px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart1 #parent-main4-container2-part1-subpart1-section1 #parent-main4-container2-part1-subpart1-section1-subsection2 {
+
+            width: 100px;
+            font-size: 15px;
+            margin-bottom: 19px;
+            text-align: center;
+            color: rgb(66, 66, 66);
+            font-weight: lighter;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart1 #parent-main4-container2-part1-subpart1-section2 {
+            height: 120px;
+            width: 100px;
+            background-color: white;
+            box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart1 #parent-main4-container2-part1-subpart1-section2 #parent-main4-container2-part1-subpart1-section2-subsection1 img {
+            height: 70px;
+            width: 100px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart1 #parent-main4-container2-part1-subpart1-section2 #parent-main4-container2-part1-subpart1-section2-subsection2 {
+
+            width: 100px;
+            font-size: 15px;
+            margin-bottom: 19px;
+            text-align: center;
+            color: rgb(66, 66, 66);
+            font-weight: lighter;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        /* subpart2 */
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart2 {
+            height: 172px;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart2 #parent-main4-container2-part1-subpart2-section1 {
+            height: 120px;
+            width: 100px;
+            background-color: white;
+            box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart2 #parent-main4-container2-part1-subpart2-section1 #parent-main4-container2-part1-subpart2-section1-subsection1 img {
+            height: 70px;
+            width: 100px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart2 #parent-main4-container2-part1-subpart2-section1 #parent-main4-container2-part1-subpart2-section1-subsection2 {
+
+            width: 100px;
+            font-size: 15px;
+            margin-bottom: 19px;
+            text-align: center;
+            color: rgb(66, 66, 66);
+            font-weight: lighter;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart2 #parent-main4-container2-part1-subpart2-section2 {
+            height: 120px;
+            width: 100px;
+            background-color: white;
+            box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart2 #parent-main4-container2-part1-subpart2-section2 #parent-main4-container2-part1-subpart2-section2-subsection1 img {
+            height: 70px;
+            width: 100px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part1 #parent-main4-container2-part1-subpart2 #parent-main4-container2-part1-subpart2-section2 #parent-main4-container2-part1-subpart2-section2-subsection2 {
+
+            width: 100px;
+            font-size: 15px;
+            margin-bottom: 19px;
+            text-align: center;
+            color: rgb(66, 66, 66);
+            font-weight: lighter;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+
+        /* part2 */
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part2 {
+            background-image: url("https://b.zmtcdn.com/data/o2_assets/3f7e2757e62fd22592b879bd56b666011742294630.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 350px;
+            width: 30%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            animation-name: mobile;
+            animation-duration: 2s;
+            animation-iteration-count: 1;
+            position: relative;
+        }
+
+        @keyframes mobile {
+            0% {
+                transform: translateY(100%);
+                bottom: 30px
+            }
+
+            100% {
+                top: 42px
+            }
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part2 #parent-main4-container2-part2-subpart1 {
+            height: 160px;
+            width: 140px;
+            margin-top: 60px;
+            box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            border-radius: 6px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part2 #parent-main4-container2-part2-subpart1 #parent-main4-container2-part2-subpart1-section1 img {
+            height: 100px;
+            width: 130px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part2 #parent-main4-container2-part2-subpart1 #parent-main4-container2-part2-subpart1-section2 {
+            width: 100px;
+            font-size: 15px;
+            margin-left: 19px;
+            margin-bottom: 19px;
+            text-align: center;
+            color: rgb(66, 66, 66);
+            font-weight: lighter;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        /* part3 of main4-container2 */
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 {
+            height: 350px;
+            width: 20%;
+            margin-right: 250px;
+        }
+
+        /* PART3-SUBPART1 */
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart1 {
+            height: 172px;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        /* PART3-SUBPART1-SECTION1 */
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart1 #parent-main4-container2-part3-subpart1-section1 {
+            height: 120px;
+            width: 100px;
+            background-color: white;
+            box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart1 #parent-main4-container2-part3-subpart1-section1 #parent-main4-container2-part3-subpart1-section1-subsection1 img {
+            height: 70px;
+            width: 100px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart1 #parent-main4-container2-part3-subpart1-section1 #parent-main4-container2-part3-subpart1-section1-subsection2 {
+            width: 100px;
+            font-size: 15px;
+            margin-bottom: 19px;
+            text-align: center;
+            color: rgb(66, 66, 66);
+            font-weight: lighter;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        /* PART3-SUBPART1-SECTION2 */
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart1 #parent-main4-container2-part3-subpart1-section2 {
+            height: 120px;
+            width: 100px;
+            background-color: white;
+            box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart1 #parent-main4-container2-part3-subpart1-section2 #parent-main4-container2-part3-subpart1-section2-subsection1 img {
+            height: 70px;
+            width: 100px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart1 #parent-main4-container2-part3-subpart1-section2 #parent-main4-container2-part3-subpart1-section2-subsection2 {
+
+            width: 100px;
+            font-size: 15px;
+            margin-bottom: 19px;
+            text-align: center;
+            color: rgb(66, 66, 66);
+            font-weight: lighter;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        /* PART3-SUBPART2 */
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart2 {
+            height: 172px;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart2 #parent-main4-container2-part3-subpart2-section1 #parent-main4-container2-part3-subpart2-section1-subsection1 img {
+            height: 70px;
+            width: 100px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart2 #parent-main4-container2-part3-subpart2-section1 #parent-main4-container2-part3-subpart2-section1-subsection2 {
+
+            width: 100px;
+            font-size: 15px;
+            margin-bottom: 19px;
+            text-align: center;
+            color: rgb(66, 66, 66);
+            font-weight: lighter;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+
+        /* PART3-SUBPART2-SECTION1 */
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart2 #parent-main4-container2-part3-subpart2-section1 {
+            height: 120px;
+            width: 100px;
+            background-color: white;
+            box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart1 #parent-main4-container2-part3-subpart1-section2 #parent-main4-container2-part3-subpart1-section2-subsection1 img {
+            height: 70px;
+            width: 100px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart1 #parent-main4-container2-part3-subpart1-section2 #parent-main4-container2-part3-subpart1-section2-subsection2 {
+
+            width: 100px;
+            font-size: 15px;
+            margin-bottom: 19px;
+            text-align: center;
+            color: rgb(66, 66, 66);
+            font-weight: lighter;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        /* PART3-SUBPART2-SECTION2 */
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart2 #parent-main4-container2-part3-subpart2-section2 {
+            height: 120px;
+            width: 100px;
+            background-color: white;
+            box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart2 #parent-main4-container2-part3-subpart2-section2 #parent-main4-container2-part3-subpart2-section2-subsection1 img {
+            height: 70px;
+            width: 100px;
+        }
+
+        #parent #parent-main4 #parent-main4-container2 #parent-main4-container2-part3 #parent-main4-container2-part3-subpart2 #parent-main4-container2-part3-subpart2-section2 #parent-main4-container2-part3-subpart2-section2-subsection2 {
+
+            width: 100px;
+            font-size: 15px;
+            margin-bottom: 19px;
+            text-align: center;
+            color: rgb(66, 66, 66);
+            font-weight: lighter;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        /* main6 */
+        #parent #parent-main6 {
+            height: 900px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        #parent #parent-main6 #parent-main6-container1 {
+            height: 190px;
+            margin-top: 100px;
+        }
+
+        #parent #parent-main6 #parent-main6-container1 img {
+            height: 190px;
+
+        }
+
+        #parent #parent-main6 #parent-main6-container2 {
+            height: 30px;
+            font-weight: 100;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color: grey;
+            font-size: 28px;
+        }
+
+        #parent #parent-main6 #parent-main6-container3 {
+            height: 30px;
+            font-weight: 100;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color: grey;
+            font-size: 28px;
+        }
+
+        /* MAIN6-CONTAINER4 */
+        #parent #parent-main6 #parent-main6-container4 {
+            height: 600px;
+            width: 100%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part1 {
+            height: 375px;
+            width: 20%;
+            background-image: linear-gradient(rgb(243, 202, 209), white);
+            border-radius: 23px;
+            border: 3px solid rgb(238, 199, 199);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part1:hover {
+            transform: scale(1.1);
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part1 #parent-main6-container4-part1-subpart1 {
+            height: 190px;
+            width: 100%;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part1 #parent-main6-container4-part1-subpart1 img {
+            height: 142px;
+            width: 142px;
+            border-radius: 19px;
+            margin-left: 70px;
+            margin-top: 20px;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part1 #parent-main6-container4-part1-subpart2 {
+            height: 25px;
+            width: 100%;
+            margin-left: 20px;
+            text-align: center;
+            margin-top: 17px;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part1 #parent-main6-container4-part1-subpart2 a {
+            height: 100px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-decoration: none;
+            color: rgb(88, 87, 87);
+            font-size: 25px;
+            font-weight: bolder;
+        }
+
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part1 #parent-main6-container4-part1-subpart3 {
+            height: 290px;
+            width: 90%;
+
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part1 #parent-main6-container4-part1-subpart3 a {
+            margin-bottom: 30px;
+            margin-left: 13px;
+            color: grey;
+            font-size: 20px;
+            text-align: center;
+            font-weight: 100;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-decoration: none;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part1 #parent-main6-container4-part1-subpart4 {
+            height: 60px;
+            width: 100%;
+            text-align: center;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part1 #parent-main6-container4-part1-subpart4 a {
+            color: rgb(92, 90, 90);
+            /* font-size: 20px;
+             text-align: center; */
+            font-weight: 100;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-decoration: none;
+        }
+
+        /* PART-2 */
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part2 {
+            height: 375px;
+            width: 20%;
+            background-image: linear-gradient(rgb(247, 247, 126), white);
+            border-radius: 23px;
+            border: 3px solid rgb(235, 235, 65);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part2:hover {
+            transform: scale(1.1);
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part2 #parent-main6-container4-part2-subpart1 {
+            height: 190px;
+            width: 100%;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part2 #parent-main6-container4-part2-subpart1 img {
+            height: 142px;
+            width: 142px;
+            border-radius: 19px;
+            margin-left: 70px;
+            margin-top: 20px;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part2 #parent-main6-container4-part2-subpart2 {
+            height: 25px;
+            width: 100%;
+            margin-left: 20px;
+            text-align: center;
+            margin-top: 17px;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part2 #parent-main6-container4-part2-subpart2 a {
+            height: 100px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-decoration: none;
+            color: rgb(88, 87, 87);
+            font-size: 25px;
+            font-weight: bolder;
+        }
+
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part2 #parent-main6-container4-part2-subpart3 {
+            height: 290px;
+            width: 90%;
+
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part2 #parent-main6-container4-part2-subpart3 a {
+            margin-bottom: 30px;
+            margin-left: 13px;
+            color: grey;
+            font-size: 20px;
+            text-align: center;
+            font-weight: 100;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-decoration: none;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part2 #parent-main6-container4-part2-subpart4 {
+            height: 60px;
+            width: 100%;
+            text-align: center;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part2 #parent-main6-container4-part2-subpart4 a {
+            color: rgb(92, 90, 90);
+            /* font-size: 20px;
+             text-align: center; */
+            font-weight: 100;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-decoration: none;
+        }
+
+        /* PART-3 */
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part3 {
+            height: 375px;
+            width: 20%;
+            background-image: linear-gradient(rgb(196, 121, 196), white);
+            border-radius: 23px;
+            border: 3px solid rgb(196, 152, 196);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part3:hover {
+            transform: scale(1.1);
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part3 #parent-main6-container4-part3-subpart1 {
+            height: 190px;
+            width: 100%;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part3 #parent-main6-container4-part3-subpart1 img {
+            height: 142px;
+            width: 142px;
+            border-radius: 19px;
+            margin-left: 70px;
+            margin-top: 20px;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part3 #parent-main6-container4-part3-subpart2 {
+            height: 25px;
+            width: 100%;
+            margin-left: 20px;
+            text-align: center;
+            margin-top: 17px;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part3 #parent-main6-container4-part3-subpart2 a {
+            height: 100px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-decoration: none;
+            color: rgb(88, 87, 87);
+            font-size: 25px;
+            font-weight: bolder;
+        }
+
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part3 #parent-main6-container4-part3-subpart3 {
+            height: 290px;
+            width: 100%;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part3 #parent-main6-container4-part3-subpart3 a {
+            margin-bottom: 30px;
+            margin-left: 13px;
+            color: grey;
+            font-size: 20px;
+            text-align: center;
+            font-weight: 100;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-decoration: none;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part3 #parent-main6-container4-part3-subpart4 {
+            height: 60px;
+            width: 100%;
+            text-align: center;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part3 #parent-main6-container4-part3-subpart4 a {
+            color: rgb(92, 90, 90);
+            /* font-size: 20px;
+             text-align: center; */
+            font-weight: 100;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-decoration: none;
+        }
+
+        /* part-4 */
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part4 {
+            height: 375px;
+            width: 20%;
+            background-image: linear-gradient(rgb(243, 202, 209), white);
+            border-radius: 23px;
+            border: 3px solid rgb(238, 199, 199);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part4:hover {
+            transform: scale(1.1);
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part4 #parent-main6-container4-part4-subpart1 {
+            height: 190px;
+            width: 100%;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part4 #parent-main6-container4-part4-subpart1 img {
+            height: 142px;
+            width: 142px;
+            border-radius: 19px;
+            margin-left: 70px;
+            margin-top: 20px;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part4 #parent-main6-container4-part4-subpart2 {
+            height: 25px;
+            width: 100%;
+            margin-left: 20px;
+            text-align: center;
+            margin-top: 17px;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part4 #parent-main6-container4-part4-subpart2 a {
+            height: 100px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-decoration: none;
+            color: rgb(88, 87, 87);
+            font-size: 25px;
+            font-weight: bolder;
+        }
+
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part4 #parent-main6-container4-part4-subpart3 {
+            height: 290px;
+            width: 90%;
+
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part4 #parent-main6-container4-part4-subpart3 a {
+            margin-bottom: 30px;
+            margin-left: 13px;
+            color: grey;
+            font-size: 20px;
+            text-align: center;
+            font-weight: 100;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-decoration: none;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part4 #parent-main6-container4-part4-subpart4 {
+            height: 60px;
+            width: 100%;
+            text-align: center;
+        }
+
+        #parent #parent-main6 #parent-main6-container4 #parent-main6-container4-part4 #parent-main6-container4-part4-subpart4 a {
+            color: rgb(92, 90, 90);
+            /* font-size: 20px;
+             text-align: center; */
+            font-weight: 100;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-decoration: none;
+        }
+
+        /* main-7 */
+        #parent #parent-main7 {
+            height: 600px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        #parent #parent-main7 #parent-main7-container1 {
+            height: 500px;
+            width: 90%;
+            background-image: linear-gradient(white, rgb(252, 228, 231));
+            border-radius: 40px;
+            border: 4px solid rgb(253, 217, 223);
+            display: flex;
+            overflow: hidden;
+            align-items: center;
+        }
+
+        #parent #parent-main7 #parent-main7-container1 #parent-main7-container1-part1 #parent-main7-container1-part1-sec1 p {
+            font-size: 45px;
+            height: 20px;
+            font-weight: bolder;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color: black;
+            margin-left: 100px;
+        }
+
+        #parent #parent-main7 #parent-main7-container1 #parent-main7-container1-part1 #parent-main7-container1-part1-sec2 p {
+            font-size: 25px;
+            /* margin-bottom: 30px; */
+            font-weight: 500;
+            width: 57%;
+            height: 5px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: rgb(82, 80, 80);
+            padding-bottom: 70px;
+            margin-left: 100px;
+        }
+
+        #parent #parent-main7 #parent-main7-container1 #parent-main7-container1-part1 #parent-main7-container1-part1-sec3 {
+            display: flex;
+            margin-left: 100px;
+        }
+
+        #parent #parent-main7 #parent-main7-container1 #parent-main7-container1-part1 #parent-main7-container1-part1-sec3 #parent-main7-container1-part1-sec3-subsec1 img {
+            height: 60px;
+            width: 190px;
+        }
+
+        #parent #parent-main7 #parent-main7-container1 #parent-main7-container1-part1 #parent-main7-container1-part1-sec3 #parent-main7-container1-part1-sec3-subsec1 img:hover {
+            transform: scale(1.1);
+        }
+
+        #parent #parent-main7 #parent-main7-container1 #parent-main7-container1-part1 #parent-main7-container1-part1-sec3 #parent-main7-container1-part1-sec3-subsec2 img {
+            height: 60px;
+            width: 190px;
+            margin-left: 19px;
+        }
+
+        #parent #parent-main7 #parent-main7-container1 #parent-main7-container1-part1 #parent-main7-container1-part1-sec3 #parent-main7-container1-part1-sec3-subsec2 img:hover {
+            transform: scale(1.1);
+        }
+
+        #parent #parent-main7 #parent-main7-container1 #parent-main7-container1-part2 {
+            height: 420px;
+            width: 40%;
+            margin-right: 80px;
+            margin-top: 80px;
+            background-image: url("https://b.zmtcdn.com/data/o2_assets/3f7e2757e62fd22592b879bd56b666011742294630.png");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            display: flex;
+            justify-content: space-evenly;
+            flex-direction: column;
+            align-items: center;
+            animation-name: ph;
+            animation-duration: 3s;
+            animation-timing-function: ease-in-out;
+        }
+
+        @keyframes ph {
+
+            0% {
+                transform: translateY(100%);
+                bottom: 30px
+            }
+
+            100% {
+                top: 42px
+            }
+        }
+
+        #parent #parent-main7 #parent-main7-container1 #parent-main7-container1-part2 #parent-main7-container1-part2-subpart2 {
+            height: 250px;
+            width: 250px;
+            border-radius: 6px;
+            background-image: url("https://b.zmtcdn.com/data/o2_assets/98cc4eba0a6f59e728e5223a70fd39551742471514.png");
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+        }
+
+        #parent #parent-main7 #parent-main7-container1 #parent-main7-container1-part2 #parent-main7-container1-part2-subpart1 {
+            height: 30px;
+            font-size: 20px;
+            width: 60%;
+            text-align: center;
+            color: rgb(80, 78, 78);
+            font-weight: 800;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        /* footer*/
+
+        #parent #parent-footer {
+            height: 600px;
+            width: 100%;
+            background-color: black;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        #parent #parent-footer #parent-footer-container1 {
+            height: 400px;
+            width: 70%;
+            /* background-color: black; */
+            display: inline;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        #parent #parent-footer #parent-footer-container1 #parent-footer-container1-part1 {
+            background-image: url("https://b.zmtcdn.com/web_assets/8313a97515fcb0447d2d77c276532a511583262271.png");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+            height: 40px;
+            width: 19%;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="parent">
+        <!-- main1 -->
+        <section>
+            <div id="parent-main1">
+                <div id="parent-main1-container1"><img
+                        src="https://b.zmtcdn.com/web_assets/8313a97515fcb0447d2d77c276532a511583262271.png" alt="">
+                </div>
+                <div id="parent-main1-container2">
+                    <h1>India's #1</h1>
+                </div>
+                <div id="parent-main1-container3">
+                    <h1>food delivery app</h1>
+                </div>
+                <div id="parent-main1-container4">
+                    <h3>Experience fast & easy online ordering</h3>
+                </div>
+                <div id="parent-main1-container5">
+                    <h3>on the Zomato app</h3>
+                </div>
+                <div id="parent-main1-container6">
+                    <div id="parent-main1-container6-button1"><a
+                            href="https://play.google.com/store/apps/dev?id=7812834815367511165&hl=en_IN&pli=1&source_caller=ui&shortlink=iwz6g6kg&c=zomato_web_hp_android&pid=zomato_web_hp_android&deep_link_value=zomato%3A%2F%2Fhome&af_xp=social&af_force_deeplink=true"><img
+                                src="https://b.zmtcdn.com/data/o2_assets/aad864bd17860b27634fe621001c32db1739350431.png"
+                                alt="get the playstore"></a></div>
+                    <div id="parent-main1-container6-button2"><a
+                            href="https://apps.apple.com/in/app/zomato-food-delivery-dining/id434613896?source_caller=ui&shortlink=xigpfha6&c=zomato_web_hp_ios&pid=zomato_web_hp_ios&deep_link_value=zomato%3A%2F%2Fhome&af_xp=social&af_force_deeplink=true"><img
+                                src="https://b.zmtcdn.com/data/o2_assets/df6464de32f4a09262cee301f65aaa661739351256.png"
+                                alt="get the appstore"></a></div>
+                </div>
+                <div id="parent-main1-container7">
+                    <h3>scroll down</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- main2 -->
+        <div id="parent-main2">
+            <div id="parent-main2-container1"><img
+                    src="https://b.zmtcdn.com/data/o2_assets/110a09a9d81f0e5305041c1b507d0f391743058910.png"
+                    alt="burger"></div>
+            <div id="parent-main2-container2">
+                <div id="parent-main2-container2-part1">
+                    <h1>Better food for</h1>
+                </div>
+                <div id="parent-main2-container2-part2">
+                    <h1>more people</h1>
+                </div>
+                <div id="parent-main2-container2-part3">
+                    <p>For over a decade, we’ve enabled our customers to discover new tastes, delivered right to their
+                        doorstep</p>
+                </div>
+            </div>
+            <div id="parent-main2-container3">
+                <div id="parent-main2-container3-part1"><img
+                        src="https://b.zmtcdn.com/data/o2_assets/b4f62434088b0ddfa9b370991f58ca601743060218.png"
+                        alt="momos">
+                </div>
+                <div id="parent-main2-container3-part2"><img
+                        src="https://b.zmtcdn.com/data/o2_assets/316495f4ba2a9c9d9aa97fed9fe61cf71743059024.png"
+                        alt="pizza">
+                </div>
+            </div>
+        </div>
+        <!-- main3 -->
+        <div id="parent-main3">
+            <div id="parent-main3-container1">
+                <div id="parent-main3-container1-part1">
+                    <div id="parent-main3-container1-part1-subpart1">
+                        <div id="parent-main3-container1-part1-subpart1-section1">
+                            <h1>3,00,000+</h1>
+                        </div>
+                        <div id="parent-main3-container1-part1-subpart1-section2">
+                            <h3>restaurants</h3>
+                        </div>
+                    </div>
+                    <div id="parent-main3-container1-part1-subpart2"><img
+                            src="https://b.zmtcdn.com/data/o2_assets/d19ec60986487a77bcb026e5efc3325f1742908200.png"
+                            alt="restaurants_logo" style="height: 70px; width: 70px;margin-top: 10px;"></div>
+                </div>
+                <div id="parent-main3-container1-part2">
+                    <div id="parent-main3-container1-part2-subpart1">
+                        <div id="parent-main3-container1-part2-subpart1-section1">
+                            <h1>800+</h1>
+                        </div>
+                        <div id="parent-main3-container1-part2-subpart1-section2">
+                            <h3>cities</h3>
+                        </div>
+                    </div>
+                    <div id="parent-main3-container1-part2-subpart2"><img
+                            src="https://b.zmtcdn.com/data/o2_assets/e7533c4081d6140da37b9f430cb7b8051743006192.png"
+                            alt="location_logo" style="height: 60px;width: 50px;margin-top: 13px;"></div>
+                </div>
+                <div id="parent-main3-container1-part3">
+                    <div id="parent-main3-container1-part3-subpart1">
+                        <div id="parent-main3-container1-part3-subpart1-section1">
+                            <h1>3 billion+</h1>
+                        </div>
+                        <div id="parent-main3-container1-part3-subpart1-section2">
+                            <h3>orders delivered</h3>
+                        </div>
+                    </div>
+                    <div id="parent-main3-container1-part3-subpart2"><img
+                            src="https://b.zmtcdn.com/data/o2_assets/713443cc5944ce4284d7e49e75e2aacf1742466222.png"
+                            alt="" style="height: 70px;width: 70px; margin-top: 10px;"></div>
+                </div>
+            </div>
+        </div>
+        <!-- MAIN4 -->
+        <div id="parent-main4">
+            <div id="parent-main4-container1">
+                <div id="parent-main4-container1-part1">
+                    <h1>What’s waiting for you</h1>
+                </div>
+                <div id="parent-main4-container1-part2">
+                    <h1>on the app?</h1>
+                </div>
+                <div id="parent-main4-container1-part3">
+                    <h3>Our app is packed with features that enable you to experience food delivery like never before
+                    </h3>
+                </div>
+
+            </div>
+            <!-- container2 -->
+            <div id="parent-main4-container2">
+                <div id="parent-main4-container2-part1">
+                    <div id="parent-main4-container2-part1-subpart1">
+                        <div id="parent-main4-container2-part1-subpart1-section1">
+                            <div id="parent-main4-container2-part1-subpart1-section1-subsection1">
+                                <img src="https://b.zmtcdn.com/data/o2_assets/d0f1639403f80f8f2c19e0d538222e661742455804.png"
+                                    alt="fruits">
+                            </div>
+                            <div id="parent-main4-container2-part1-subpart1-section1-subsection2">
+                                <p>Healthy
+                                </p>
+                            </div>
+                        </div>
+                        <div id="parent-main4-container2-part1-subpart1-section2">
+                            <div id="parent-main4-container2-part1-subpart1-section2-subsection1">
+                                <img src="https://b.zmtcdn.com/data/o2_assets/82f145180cd6f920a8a8617dda366a0a1742455963.png"
+                                    alt="green button">
+                            </div>
+                            <div id="parent-main4-container2-part1-subpart1-section2-subsection2">
+                                <p>Veg Mode
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="parent-main4-container2-part1-subpart2">
+                        <div id="parent-main4-container2-part1-subpart2-section1">
+                            <!-- * -->
+                            <div id="parent-main4-container2-part1-subpart2-section1-subsection1">
+                                <img src="https://b.zmtcdn.com/data/o2_assets/5e7aab0f183b36fc12c29279f0cb55181742462245.png"
+                                    alt="party snacks">
+                            </div>
+                            <div id="parent-main4-container2-part1-subpart2-section1-subsection2">
+                                <p>Plan
+                                    a Party</p>
+                            </div>
+                            <!-- * -->
+                        </div>
+                        <div id="parent-main4-container2-part1-subpart2-section2">
+                            <div id="parent-main4-container2-part1-subpart2-section2">
+                                <div id="parent-main4-container2-part1-subpart2-section2-subsection1">
+                                    <img src="https://b.zmtcdn.com/data/o2_assets/867f86a10503998e437963bb37c451591742455764.png"
+                                        alt="gift cards">
+                                </div>
+                                <div id="parent-main4-container2-part1-subpart2-section2-subsection2">
+                                    <p>
+                                        gift cards </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="parent-main4-container2-part2">
+                    <!-- <img src="https://b.zmtcdn.com/data/o2_assets/3f7e2757e62fd22592b879bd56b666011742294630.png" alt="" style="height: 350px;"> -->
+                    <div id="parent-main4-container2-part2-subpart1">
+                        <div id="parent-main4-container2-part2-subpart1-section1">
+                            <img src="https://b.zmtcdn.com/data/o2_assets/cc1caf220c91be38dd94cce12b416fcd1746550226.png"
+                                alt="Schedule your order">
+                        </div>
+                        <div id="parent-main4-container2-part2-subpart1-section2">
+                            <p>Schedule your order</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="parent-main4-container2-part3">
+                    <div id="parent-main4-container2-part3-subpart1">
+                        <div id="parent-main4-container2-part3-subpart1-section1">
+                            <div id="parent-main4-container2-part3-subpart1-section1-subsection1">
+                                <img src="https://b.zmtcdn.com/data/o2_assets/6e27c9acde6045c272a28e6eb275727e1742455789.png"
+                                    alt="GOURMET">
+                            </div>
+                            <div id="parent-main4-container2-part3-subpart1-section1-subsection2">
+                                <p>Gourmet</p>
+                            </div>
+                        </div>
+                        <div id="parent-main4-container2-part3-subpart1-section2">
+                            <div id="parent-main4-container2-part3-subpart1-section2-subsection1">
+                                <img src="https://b.zmtcdn.com/data/o2_assets/813952c961fd13588cb71867d84ea7dc1742455815.png"
+                                    alt="offers">
+                            </div>
+                            <div id="parent-main4-container2-part3-subpart1-section2-subsection2">
+                                <p>Offers</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="parent-main4-container2-part3-subpart2">
+                        <div id="parent-main4-container2-part3-subpart2-section1">
+                            <div id="parent-main4-container2-part3-subpart2-section1-subsection1">
+                                <img src="https://b.zmtcdn.com/data/o2_assets/06d090307e02772693ac06123b53459b1742455939.png"
+                                    alt="food on train">
+                            </div>
+                            <div id="parent-main4-container2-part3-subpart2-section1-subsection2">
+                                <p>Food on train</p>
+                            </div>
+                        </div>
+                        <div id="parent-main4-container2-part3-subpart2-section2">
+                            <div id="parent-main4-container2-part3-subpart2-section2-subsection1">
+                                <img src="https://b.zmtcdn.com/data/o2_assets/5e973dd10c387878009c66d625ae541a1746550690.png"
+                                    alt="collections">
+                            </div>
+                            <div id="parent-main4-container2-part3-subpart2-section2-subsection2">
+                                <p>collections</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- main-6 -->
+        <div id="parent-main6">
+            <div id="parent-main6-container1"><img
+                    src="https://b.zmtcdn.com/data/o2_assets/81ed35564614cbdf5188bb72dc7e57b51739536377.png" alt="">
+            </div>
+            <div id="parent-main6-container2">
+                <p>POWERING INDIA’S</p>
+            </div>
+            <div id="parent-main6-container3">
+                <p>CHANGING LIFESTYLES</p>
+            </div>
+            <div id="parent-main6-container4">
+                <div id="parent-main6-container4-part1">
+                    <div id="parent-main6-container4-part1-subpart1"><a
+                            href="https://www.zomato.com/puttur-ap/restaurants"><img
+                                src="https://b.zmtcdn.com/data/o2_assets/d1eee2be61cf47e2332cb7c49475c0981739777714.png"
+                                alt="zomato"></a></div>
+                    <div id="parent-main6-container4-part1-subpart2"><a
+                            href="https://www.zomato.com/puttur-ap/restaurants">zomato</a></div>
+                    <div id="parent-main6-container4-part1-subpart3"><a
+                            href="https://www.zomato.com/puttur-ap/restaurants">
+                            <p>Get the aap now to start ordering your Favorite dishes!</p>
+                        </a></div>
+                    <div id="parent-main6-container4-part1-subpart4"><a
+                            href="https://www.zomato.com/puttur-ap/restaurants">Check it out &#8250;</a> </div>
+                </div>
+                <!-- part2  -->
+                <div id="parent-main6-container4-part2">
+                    <div id="parent-main6-container4-part2-subpart1"><a href="https://blinkit.com/"><img
+                                src="https://b.zmtcdn.com/data/o2_assets/071cb96db84f20eea3a39804e113bdee1739777655.png"
+                                alt="blinkit"></a></div>
+                    <div id="parent-main6-container4-part2-subpart2"><a href="https://blinkit.com/">blinkit</a></div>
+                    <div id="parent-main6-container4-part2-subpart3"><a href="https://blinkit.com/">
+                            <p>Choose from 10,000+ products & get them delivered in minutes</p>
+                        </a></div>
+                    <div id="parent-main6-container4-part2-subpart4"><a href="https://blinkit.com/">Check it out
+                            &#8250;</a> </div>
+                </div>
+                <!-- part3  -->
+                <div id="parent-main6-container4-part3">
+                    <div id="parent-main6-container4-part3-subpart1"><a href="https://www.district.in/"><img
+                                src="https://b.zmtcdn.com/data/o2_assets/38bf2d77d9391b8b1866e3ae2b5fe19a1739777683.png"
+                                alt="district"></a></div>
+                    <div id="parent-main6-container4-part3-subpart2"><a href="https://www.district.in/">district</a>
+                    </div>
+                    <div id="parent-main6-container4-part3-subpart3"><a href="https://www.district.in/">
+                            <p>The best of events,movies,dining,and everything you love!</p>
+                        </a></div>
+                    <div id="parent-main6-container4-part3-subpart4"><a href="https://www.district.in/">Check it out
+                            &#8250;</a> </div>
+                </div>
+                <!-- part4  -->
+                <div id="parent-main6-container4-part4">
+                    <div id="parent-main6-container4-part4-subpart1"><a href="https://www.hyperpure.com/"><img
+                                src="https://b.zmtcdn.com/data/o2_assets/9207cd0fc68c4ac55cfd3bfa00c02a351739777699.png"
+                                alt="hyperpure"></a></div>
+                    <div id="parent-main6-container4-part4-subpart2"><a href="https://www.hyperpure.com/">hyperpure</a>
+                    </div>
+                    <div id="parent-main6-container4-part4-subpart3"><a href="https://www.hyperpure.com/">
+                            <p>offering complete supply chain solution of your restaurant</p>
+                        </a></div>
+                    <div id="parent-main6-container4-part4-subpart4"><a href="https://www.hyperpure.com/">Check it out
+                            &#8250;</a> </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- main7 -->
+        <div id="parent-main7">
+            <div id="parent-main7-container1">
+                <div id="parent-main7-container1-part1">
+                    <div id="parent-main7-container1-part1-sec1">
+                        <p>Download the app now!</p>
+                    </div>
+                    <div id="parent-main7-container1-part1-sec2">
+                        <p>Experience seamless online ordering only on the zomato app </p>
+                    </div>
+                    <div id="parent-main7-container1-part1-sec3">
+                        <div id="parent-main7-container1-part1-sec3-subsec1">
+                            <a
+                                href="https://play.google.com/store/apps/dev?id=7812834815367511165&hl=en_IN&pli=1&source_caller=ui&shortlink=iwz6g6kg&c=zomato_web_hp_android&pid=zomato_web_hp_android&deep_link_value=zomato%3A%2F%2Fhome&af_xp=social&af_force_deeplink=true"><img
+                                    src="https://b.zmtcdn.com/data/o2_assets/aad864bd17860b27634fe621001c32db1739350431.png"
+                                    alt="playstore"></a>
+                        </div>
+                        <div id="parent-main7-container1-part1-sec3-subsec2">
+                            <a
+                                href="https://apps.apple.com/in/app/zomato-food-delivery-dining/id434613896?source_caller=ui&shortlink=xigpfha6&c=zomato_web_hp_ios&pid=zomato_web_hp_ios&deep_link_value=zomato%3A%2F%2Fhome&af_xp=social&af_force_deeplink=true"><img
+                                    src="https://b.zmtcdn.com/data/o2_assets/df6464de32f4a09262cee301f65aaa661739351256.png"
+                                    alt="applestore"></a>
+                        </div>
+                    </div>
+                </div>
+                <div id="parent-main7-container1-part2">
+                    <div id="parent-main7-container1-part2-subpart1">
+                        <p>Scan the QR code to download the app</p>
+                    </div>
+                    <div id="parent-main7-container1-part2-subpart2">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer -->
+        <div id="parent-footer">
+            <div id="parent-footer-container1">
+                <div id="parent-footer-container1-part1"></div>
+                <div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
